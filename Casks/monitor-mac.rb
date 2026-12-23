@@ -4,7 +4,7 @@ cask "monitor-mac" do
 
   url "https://github.com/Jonathanlight/monitor_mac/releases/download/v#{version}/Monitor-Mac-#{version}.dmg"
   name "Monitor Mac"
-  desc "See what slows your Mac down, free up space and remove apps cleanly"
+  desc "Shows what slows the computer down, frees up space and removes apps cleanly"
   homepage "https://github.com/Jonathanlight/monitor_mac"
 
   livecheck do
@@ -13,7 +13,7 @@ cask "monitor-mac" do
   end
 
   auto_updates true
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "Monitor Mac.app"
 

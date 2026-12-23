@@ -1,8 +1,11 @@
 # Jonathanlight's Homebrew tap
 
 ```bash
+brew trust jonathanlight/tap
 brew install --cask jonathanlight/tap/monitor-mac
 ```
+
+Homebrew 7 asks you to trust a non-official tap once before installing from it.
 
 | Cask | App |
 |---|---|
